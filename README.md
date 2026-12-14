@@ -1,1 +1,3 @@
-Welcome to the Farm inputs and Harvesting Management System repository.The project is designed to simplify and improve agricultural management by providing an organized
+Farm Inputs and Harvesting Management System
+
+Welcome to the Farm Inputs and Harvesting Management System repository. This project is designed to simplify and improve agricultural management by providing an organized platform for managing farm inputs such as seeds, fertilizers, pesticides, and farming equipment, as well as monitoring harvesting activities. The system aims to help farmers keep track of available resources, manage farm supplies efficiently, record harvesting information, and improve productivity. It provides a reliable way to organize farm operations, reduce resource wastage, and support better decision-making in agricultural activities.
